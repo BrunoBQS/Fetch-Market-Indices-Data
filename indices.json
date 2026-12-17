@@ -1,26 +1,26 @@
 {
     "SPX": {
-        "price": 7180.28,
-        "change": 2.96
+        "price": 7196.6,
+        "change": 3.19
     },
     "DJI": {
-        "price": 48890.41,
-        "change": 2.03
+        "price": 48973.79,
+        "change": 2.21
     },
     "IXIC": {
-        "price": 24353.12,
-        "change": 3.86
+        "price": 24420.18,
+        "change": 4.14
     },
     "RUT": {
-        "price": 2664.84,
-        "change": 2.23
+        "price": 2667.86,
+        "change": 2.34
     },
     "VIX": {
-        "price": 20.61,
-        "change": -13.29
+        "price": 20.38,
+        "change": -14.26
     },
     "BTC": {
-        "price": 46274.93,
-        "change": 5.2
+        "price": 45807.62,
+        "change": 4.14
     }
 }
