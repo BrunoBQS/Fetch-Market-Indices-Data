@@ -16,11 +16,11 @@
         "change": 0.47
     },
     "VIX": {
-        "price": 14.82,
-        "change": -5.48
+        "price": 17.1,
+        "change": 15.38
     },
     "BTC": {
-        "price": 48693.25,
-        "change": -1.23
+        "price": 48275.58,
+        "change": -1.95
     }
 }
