@@ -12,15 +12,15 @@
         "change": -0.83
     },
     "RUT": {
-        "price": 2645.17,
+        "price": 2645.18,
         "change": -1.53
     },
     "VIX": {
-        "price": 16.82,
-        "change": 8.17
+        "price": 17.59,
+        "change": 4.58
     },
     "BTC": {
-        "price": 50740.22,
-        "change": 5.64
+        "price": 51070.53,
+        "change": 2.27
     }
 }
